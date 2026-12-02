@@ -3,7 +3,6 @@
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-22.04%2B-E95420?logo=ubuntu&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-repo-F05032?logo=git&logoColor=white)
 
-**Próxima página:** [Wiki 2 — Clonar o repositório e aplicar patches](2-Clonar-Repositorio-e-Aplicar-Patches)
 
 ---
 
