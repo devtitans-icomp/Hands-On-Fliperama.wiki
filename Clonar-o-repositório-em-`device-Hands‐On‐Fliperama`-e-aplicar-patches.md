@@ -3,7 +3,6 @@
 ![Bash](https://img.shields.io/badge/Bash-apply__patches.sh-4EAA25?logo=gnubash&logoColor=white)
 ![AOSP](https://img.shields.io/badge/AOSP-14%20(r67)-3DDC84?logo=android&logoColor=white)
 
-**Página anterior:** [Wiki 1 — Configurar a área de trabalho](1-Configurar-Area-de-Trabalho-AOSP14) · **Próxima página:** [Wiki 3 — Compilar a imagem](3-Compilar-a-Imagem-e-Confirmar-o-Fluxo)
 
 ---
 
