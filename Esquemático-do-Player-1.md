@@ -1,6 +1,5 @@
 # Esquemático do Player 1
  
-![Esquemático do Player 1](img/esquematico-player1.png)
  
 Esquema elétrico do Player 1, ligado direto ao header de 40 pinos de uma **Raspberry Pi 4 Model B** (desenho feito no Fritzing).
  
