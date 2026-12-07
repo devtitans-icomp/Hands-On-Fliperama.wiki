@@ -1,3 +1,9 @@
+![AOSP](https://img.shields.io/badge/AOSP-14%20(r67)-3DDC84?logo=android&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-4-C51A4A?logo=raspberrypi&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-22.04%2B-E95420?logo=ubuntu&logoColor=white)
+![Git](https://img.shields.io/badge/Git-repo-F05032?logo=git&logoColor=white)
+
+
 # Device Tree Overlay (entrada do Fliperama)
  
 Este documento explica como os botões ligados ao header da Raspberry Pi 4B chegam ao Android como teclas.
