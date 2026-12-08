@@ -32,58 +32,96 @@ NCPU=$(grep -c '^processor' /proc/cpuinfo)
 TOTAL=$((MIN * 60))
 
 if [ ! -r "$TEMP" ]; then
-    echo "Não consegui ler $TEMP"
-    exit 1
+   
+     echo "Não consegui ler $TEMP"
+    
+     exit 1
+
 fi
 
 HAVE_VC=0
-command -v vcgencmd >/dev/null 2>&1 && HAVE_VC=1
 
-cleanup() {
-    if [ -f "$PIDS" ]; then
+ command -v vcgencmd >/dev/null 2>&1 && HAVE_VC=1
+
+ cleanup() {
+ 
+   if [ -f "$PIDS" ]; then
+
         kill $(cat "$PIDS") 2>/dev/null
+
         rm -f "$PIDS"
+
     fi
+
 }
+
 trap cleanup EXIT INT TERM
 
+
 echo "segundos,temp_c,freq_khz,throttled" > "$OUT"
+
 echo "Gravando em $OUT (${MIN} min, a cada ${INT} s, ${NCPU} núcleos)"
 
 # carga de CPU: um laço ocupado por núcleo
+
 i=0
+
 while [ "$i" -lt "$NCPU" ]; do
+
     ( while :; do :; done ) &
+
     echo $! >> "$PIDS"
+
     i=$((i + 1))
+
 done
 
 START=$(date +%s)
+
 MAXT=0
+
 MINF=99999999
+
 while :; do
+
     NOW=$(date +%s)
+
     EL=$((NOW - START))
+
     [ "$EL" -gt "$TOTAL" ] && break
 
     T=$(cat "$TEMP")
+
     F=$(cat "$FREQ" 2>/dev/null)
+
     [ -z "$F" ] && F=0
+
     TC="$((T / 1000)).$(( (T % 1000) / 100 ))"
+
     TH="n/a"
+
     [ "$HAVE_VC" -eq 1 ] && TH=$(vcgencmd get_throttled 2>/dev/null | cut -d= -f2)
 
     echo "${EL},${TC},${F},${TH}" >> "$OUT"
+
     [ "$T" -gt "$MAXT" ] && MAXT=$T
+
     [ "$F" -gt 0 ] && [ "$F" -lt "$MINF" ] && MINF=$F
 
     sleep "$INT"
+
 done
 
 cleanup
+
 UV=$(dmesg 2>/dev/null | grep -ciE "under-?volt")
+
 echo "----- Resumo -----"
+
 echo "Temperatura máxima: $((MAXT / 1000)).$(( (MAXT % 1000) / 100 )) °C (limite do critério: 75 °C)"
+
 echo "Frequência mínima:  ${MINF} kHz"
+
 echo "Registros de under-voltage no dmesg: ${UV}"
+
 echo "CSV: $OUT"
