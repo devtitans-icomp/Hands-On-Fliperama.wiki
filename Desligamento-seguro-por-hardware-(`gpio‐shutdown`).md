@@ -10,7 +10,7 @@
 ![ADB](https://img.shields.io/badge/ADB-depura%C3%A7%C3%A3o-0F9D8F?logo=android&logoColor=white)
 ![Controle](https://img.shields.io/badge/Controle-USB%20%2F%20GPIO-1E9E5A)
 ![Status](https://img.shields.io/badge/Status-em%20desenvolvimento-2563EB)
-![Fliperama](https://img.shields.io/badge/Fliperama-arcade-FF1E6E?style=for-the-badge&logo=arcade&logoColor=white)
+![Fliperama](https://img.shields.io/badge/Fliperama-arcade-FF1E6E)
 
 
 
