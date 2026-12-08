@@ -14,7 +14,8 @@
 
 ---
 
-#!/system/bin/sh
+
+## !/system/bin/sh
 # Teste de carga térmica da Raspberry Pi 4B (issue #14 / BN-07A).
 
  Uso (no Android):  sh thermal_stress.sh [minutos] [intervalo_em_segundos]
