@@ -1,13 +1,13 @@
 #!/system/bin/sh
 # Teste de carga térmica da Raspberry Pi 4B (issue #14 / BN-07A).
 #
-# Uso (no Android):  sh thermal_stress.sh [minutos] [intervalo_em_segundos]
-# Padrão: 30 minutos, uma amostra a cada 10 s.
-#
-# O script carrega todos os núcleos da CPU com laços ocupados e grava um CSV em
-# /data/local/tmp. A carga de GPU não é gerada aqui: rode ao mesmo tempo o
-# emulador com um jogo exigente (ou um benchmark de GPU).
-# Rode com o gabinete FECHADO, na configuração final de ventilação.
+ Uso (no Android):  sh thermal_stress.sh [minutos] [intervalo_em_segundos]
+ Padrão: 30 minutos, uma amostra a cada 10 s.
+
+ O script carrega todos os núcleos da CPU com laços ocupados e grava um CSV em
+ /data/local/tmp. A carga de GPU não é gerada aqui: rode ao mesmo tempo o
+ emulador com um jogo exigente (ou um benchmark de GPU).
+ Rode com o gabinete FECHADO, na configuração final de ventilação.
 
 MIN=${1:-30}
 INT=${2:-10}
