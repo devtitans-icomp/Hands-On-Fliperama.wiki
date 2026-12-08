@@ -1,0 +1,31 @@
+<html><head></head><body><h1>Homologação térmica, de alimentação e de áudio da Raspberry Pi 4B</h1>
+<p>Issue <strong>#14</strong> (código no cronograma: <strong>BN-07A</strong>, janela 08/12 a 10/12).
+Pré-requisitos: #4 (AOSP base funcionando) e #6 (pinagem definitiva).</p>
+<blockquote>
+<p><strong>Status:</strong> modelo para preencher durante a homologação. Os campos marcados como <em>a preencher</em> dependem de medições na placa. Nenhum resultado foi registrado ainda.</p>
+</blockquote>
+<h2>1. Objetivo</h2>
+<p>Garantir que a Raspberry Pi 4B (4 GB) opere de forma contínua dentro do gabinete fechado, sem estrangulamento térmico, sem queda de tensão e com áudio limpo nas caixas acústicas.</p>
+<p><strong>Por quê:</strong> o SoC BCM2711 reduz a frequência da CPU a partir de <strong>80 °C</strong>. Em um gabinete fechado de madeira, sem dissipação adequada, isso derruba a taxa de quadros do emulador depois de 15 a 20 minutos de uso.</p>
+<h2>2. Critérios de aceitação</h2>
+
+Critério | Meta | Resultado
+-- | -- | --
+Dissipadores e ventilação ativa fixados mecanicamente | instalados | a preencher
+Temperatura do SoC após 30 min de carga | < 75 °C | a preencher
+Frequência da CPU (scaling_cur_freq) | estável, sem redução | a preencher
+Flags de throttling | 0x0 | a preencher
+Áudio nas caixas | volume adequado, sem ruído parasitário | a preencher
+dmesg | sem registros de under-voltage | a preencher
+
+
+<h2>9. Decisões e pendências</h2>
+<ul>
+<li><em>a preencher</em></li>
+</ul>
+<h2>10. Referências</h2>
+<ul>
+<li>Script de carga: <code>scripts/thermal_stress.sh</code></li>
+<li>Documentação de hardware: <code>docs/hardware/</code></li>
+<li>Issues #4, #6, #14 e #15</li>
+</ul></body></html>
