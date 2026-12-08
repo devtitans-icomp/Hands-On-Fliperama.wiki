@@ -13,6 +13,7 @@
 ![Fliperama](https://img.shields.io/badge/Fliperama-arcade-FF1E6E?style=for-the-badge&logo=arcade&logoColor=white)
 
 
+
 <html><head></head><body><h1>Desligamento seguro por hardware (<code>gpio-shutdown</code>)</h1>
 <p>Issue <strong>#15</strong> (código no cronograma: <strong>BN-07B</strong>, janela 10/12 a 11/12).
 Pré-requisitos: #6 (pinagem definitiva dos controles) e #11 (overlay <code>gpio-keys</code>).</p>
