@@ -68,7 +68,7 @@ A Pi deve ficar longe dos dois manches. Para economizar espaço e calor, a fonte
  
 O painel de 690 × 240 mm é dividido em duas metades de 345 mm, uma por jogador, na mesma ordem do protótipo: manche à esquerda e botões à direita. O jogador fica junto à borda de 690 mm, no lado de Y = 240 mm.
  
-## Obs: Imagem Exemplo aqui deve ser tirada uma foto original do gabinete e posto no lugar dese protótipo !
+## Obs: Imagem Exemplo aqui deve ser tirada uma foto do gabinete original e posto no lugar dese protótipo !
 
 
 <img width="895" height="504" alt="Gabinete_2 " src="https://github.com/user-attachments/assets/f0336f6b-5a5a-499a-98cd-c9a46690c8da" />
