@@ -71,7 +71,7 @@ O painel de 690 × 240 mm é dividido em duas metades de 345 mm, uma por jogador
 ## Obs: Imagem Exemplo aqui deve ser tirada uma foto do gabinete original e posto no lugar dese protótipo !
 
 
-<img width="895" height="504" alt="Gabinete_2 " src="https://github.com/user-attachments/assets/f0336f6b-5a5a-499a-98cd-c9a46690c8da" />
+<img width="875" height="399" alt="Gabinete 3" src="https://github.com/user-attachments/assets/f188f96c-09ac-4282-a481-d8d61da6fa36" />
 
 
  
