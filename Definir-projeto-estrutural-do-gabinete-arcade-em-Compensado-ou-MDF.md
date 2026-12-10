@@ -34,7 +34,7 @@ O protótipo de base é a **"Caixa controle arcade dupla"** da Romer Games (made
 | Altura | 100 mm |
 | Peso | 4 kg |
 | Material | madeira compensada |
-| Furos (segundo o anúncio) | 14 |
+| Furos () | 16 |
  
 Na foto do protótipo aparecem **2 furos de manche e 16 furos de botão** (8 por jogador), mais do que os 14 do anúncio. A contagem do anúncio não deve ser tomada como especificação.
  
