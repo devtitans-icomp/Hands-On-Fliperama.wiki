@@ -19,7 +19,7 @@
 # Gabinete: espaço interno e layout do painel ( Obs: aqui todo esse protótipo pode ser mudado)
  
 Dimensões internas e mapa de furação do painel do **Control Deck duplo** (BN-08).
-Para o projeto estrutural e a montagem, veja também [`gabinete-mdf.md`](gabinete-mdf.md).
+
  
 > **Status:** rascunho. As medidas do protótipo de referência estão registradas, mas a espessura do material, o modelo do manche, o diâmetro dos botões e os botões de serviço ainda não foram definidos. Os números do layout são uma proposta e devem ser validados com um gabarito em escala 1:1 antes de furar.
  
