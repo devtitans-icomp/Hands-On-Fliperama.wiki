@@ -68,11 +68,9 @@ A Pi deve ficar longe dos dois manches. Para economizar espaço e calor, a fonte
  
 O painel de 690 × 240 mm é dividido em duas metades de 345 mm, uma por jogador, na mesma ordem do protótipo: manche à esquerda e botões à direita. O jogador fica junto à borda de 690 mm, no lado de Y = 240 mm.
  
-Desenho de referência: [`img/painel-furacao-rascunho.svg`](img/painel-furacao-rascunho.svg).
 
-![alt](/home/perceu/Documentos/DevTitans/Hands-On-Fliperama/Embarcados/Embarcados 2/painel-furacao-rascunho.svg)
+/home/perceu/Documentos/DevTitans/Hands-On-Fliperama/Embarcados/Embarcados 2/files/Gabinete_Fliperama.webp
 
-![Rascunho da furação do painel](img/painel-furacao-rascunho.svg)
  
 ### Diâmetros assumidos
  
