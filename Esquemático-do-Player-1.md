@@ -38,7 +38,7 @@ O desenho não tem resistores, transistores nem alimentação de 5 V ou 3,3 V. C
 - **Botão solto:** o pull-up mantém o GPIO em 3,3 V (lido como 1).
 - **Botão pressionado:** a chave liga o GPIO ao GND e o nível cai a 0 V (lido como 0).
  
-Como não há resistores de pull-up no desenho, o circuito depende do **pull-up interno, habilitado por software** no overlay (`brcm,pull = <2>`, veja [`device-tree.md`](device-tree.md)). Por isso o `gpio-keys` declara os botões como `GPIO_ACTIVE_LOW`.
+Como não há resistores de pull-up no desenho, o circuito depende do **pull-up interno, habilitado por software** no overlay (`brcm,pull = <2>`, veja [`device-tree.md`](https://github.com/devtitans-icomp/Hands-On-Fliperama/wiki/Device-Tree-Overlay-(entrada-do-Fliperama))). Por isso o `gpio-keys` declara os botões como `GPIO_ACTIVE_LOW`.
  
 ## Ligações
  
