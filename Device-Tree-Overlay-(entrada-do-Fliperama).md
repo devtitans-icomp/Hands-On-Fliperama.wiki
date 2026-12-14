@@ -31,7 +31,7 @@ botão (fecha para o GND)
   → aplicativo / emulador
 ```
  
-A tabela completa, ponto a ponto, está em [`pinagem.md`](pinagem.md).
+A tabela completa, ponto a ponto, está em [`pinagem.md`](https://github.com/devtitans-icomp/Hands-On-Fliperama/wiki/Pinagem-e-rastreabilidade).
  
 ## 2. `gpio-keys`
  
