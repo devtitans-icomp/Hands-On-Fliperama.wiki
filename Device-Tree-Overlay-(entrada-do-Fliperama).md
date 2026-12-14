@@ -109,7 +109,7 @@ Teste direto no cartão SD, sem refazer a imagem:
 dtoverlay=fliperama-keys
 ```
 3. Se o P2 START continuar no GPIO14, comente `enable_uart=1` nesse teste.
-4. Reinicie e valide com [`diagnostico.md`](diagnostico.md).
+4. Reinicie e valide com [`diagnostico.md`](https://github.com/devtitans-icomp/Hands-On-Fliperama/wiki/Diagn%C3%B3stico-de-hardware).
  
 Integração à imagem: o `device/brcm/rpi4/mkbootimg.mk` copia `device/brcm/rpi4/boot/*` e `$(KERNEL_PATH)/overlays/*` para a partição de boot. Para o overlay entrar na imagem, é preciso fazer essa regra copiar o `.dtbo` do projeto e incluir a linha `dtoverlay=` no `config.txt`. Isso faz parte da issue #12.
  
