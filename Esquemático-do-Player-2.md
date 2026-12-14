@@ -75,7 +75,7 @@ Os terminais 1 de todas as chaves estão em uma linha horizontal única, na part
 
 
 
-# Esquematico Player2
+# Esquemático do Player 2
 
 
 
