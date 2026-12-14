@@ -74,6 +74,8 @@ Os terminais 1 de todas as chaves estão em uma linha horizontal única, na part
 | GND | pinos 30 e 34 | pinos 30 e 34 |
 
 
+# Esquematico Player2
+
 
 
 <img width="1098" height="778" alt="esquematico-player2" src="https://github.com/user-attachments/assets/ad3d1926-85c4-4cef-bf09-394302548228" />
