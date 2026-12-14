@@ -18,7 +18,7 @@
  
 ![Esquemático do Player 2](img/esquematico-player2.png)
  
-Esquema elétrico do Player 2, ligado direto ao header de 40 pinos de uma **Raspberry Pi 4 Model B** (desenho feito no Fritzing). O Player 1 está em [`Esquematico-player1.md`](Esquematico-player1.md); os dois jogadores usam a mesma placa e o mesmo GND comum, com GPIO diferentes.
+Esquema elétrico do Player 2, ligado direto ao header de 40 pinos de uma **Raspberry Pi 4 Model B** (desenho feito no Fritzing). O Player 1 está em [`Esquematico-player1.md`](https://github.com/devtitans-icomp/Hands-On-Fliperama/wiki/Esquem%C3%A1tico-do-Player-1); os dois jogadores usam a mesma placa e o mesmo GND comum, com GPIO diferentes.
  
 ## Visão geral
  
