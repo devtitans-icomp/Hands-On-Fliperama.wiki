@@ -17,7 +17,7 @@
  
 Este documento explica como os botões ligados ao header da Raspberry Pi 4B chegam ao Android como teclas.
  
-> **Status:** o overlay [`hardware/dts/fliperama-keys.dts`](../../hardware/dts/fliperama-keys.dts) é uma **proposta ainda não validada em hardware**. Antes de marcar este documento como definitivo, é preciso conferir no equipamento, com os comandos de [`diagnostico.md`](diagnostico.md), que os dois dispositivos aparecem e que cada botão gera o evento esperado.
+> **Status:** o overlay [`hardware/dts/fliperama-keys.dts`](../../hardware/dts/fliperama-keys.dts) é uma **proposta ainda não validada em hardware**. Antes de marcar este documento como definitivo, é preciso conferir no equipamento, com os comandos de [`diagnostico.md`](https://github.com/devtitans-icomp/Hands-On-Fliperama/wiki/Diagn%C3%B3stico-de-hardware), que os dois dispositivos aparecem e que cada botão gera o evento esperado.
  
 ## 1. Caminho do sinal
  
