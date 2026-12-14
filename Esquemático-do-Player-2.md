@@ -58,7 +58,7 @@ Como não há resistores de pull-up no desenho, o circuito depende do **pull-up 
 | S8 D | 13 | GPIO27 |
 | S9 START | 8 | GPIO14 |
  
-A tabela completa, até o Android KeyCode, está em [`pinagem.md`](pinagem.md).
+A tabela completa, até o Android KeyCode, está em [`pinagem.md`](https://github.com/devtitans-icomp/Hands-On-Fliperama/wiki/Pinagem-e-rastreabilidade).
  
 ## Barramento de GND
  
