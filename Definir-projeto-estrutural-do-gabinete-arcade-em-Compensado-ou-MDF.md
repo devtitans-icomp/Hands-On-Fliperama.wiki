@@ -68,10 +68,11 @@ A Pi deve ficar longe dos dois manches. Para economizar espaço e calor, a fonte
  
 O painel de 690 × 240 mm é dividido em duas metades de 345 mm, uma por jogador, na mesma ordem do protótipo: manche à esquerda e botões à direita. O jogador fica junto à borda de 690 mm, no lado de Y = 240 mm.
  
-## Obs: Imagem Exemplo aqui deve ser tirada uma foto do gabinete original e posto no lugar dese protótipo !
+## Obs: Imagem do gabinete em formato original o mais próximo do esperado !
 
 
-<img width="875" height="399" alt="Gabinete 3" src="https://github.com/user-attachments/assets/f188f96c-09ac-4282-a481-d8d61da6fa36" />
+<img width="1493" height="640" alt="ArcadeFliperama" src="https://github.com/user-attachments/assets/db043dbc-655f-414b-a5f7-e6e6da6483da" />
+
 
 
  
